@@ -1,6 +1,6 @@
 cask "synlexa-studio" do
-  version "0.4.5"
-  sha256 "ce92ab081457224611c256b5ade1e4f3ddf18000d95e694e8f7a999e5d10919a"
+  version "0.4.6"
+  sha256 "83c9536c50ead09d849dc7ed16e50b43d1d54a2592746086fa49f24fced09dfc"
 
   url "https://github.com/Synlexa/synlexa-studio/releases/download/v#{version}/Synlexa-Studio-v#{version}-universal-apple-darwin.dmg"
   name "Synlexa Studio"

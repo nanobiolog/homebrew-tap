@@ -1,22 +1,22 @@
 class SynlexaStudio < Formula
   desc "Deterministic structural biology, peptide, CRISPR, SMILES, and MCP workbench"
   homepage "https://www.synlexa.com/download"
-  version "0.4.5"
+  version "0.4.6"
   license "Apache-2.0"
 
   on_macos do
     url "https://github.com/Synlexa/synlexa-studio/releases/download/v#{version}/synlexa-studio-v#{version}-universal-apple-darwin.tar.gz"
-    sha256 "223bb84d604813f2b513a353bde5d5268f7546ba37890290cdf9bf603e25cbcc"
+    sha256 "cb79f9abb501efe52118acd67a0af87401947b4f8e4978d145867645067cf00d"
   end
 
   on_linux do
     on_intel do
       url "https://github.com/Synlexa/synlexa-studio/releases/download/v#{version}/synlexa-studio-v#{version}-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "732dd870b7bc41596d646ea88184d714c98de4f3ff554c3cbd97a35d47ba2aa4"
+      sha256 "ba087f4fd6bc333306e077be8342155c0aa324cbdea1e7b0892b551fdb02e608"
     end
     on_arm do
       url "https://github.com/Synlexa/synlexa-studio/releases/download/v#{version}/synlexa-studio-v#{version}-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "51c45e8e259d1405982fbfae741983820dfd9110fb1691c2ce93fce36de2da09"
+      sha256 "70f5be008c67d92521be80ade9ccaf4590b62fda6ba38d320285ef884c376ab5"
     end
   end
 
